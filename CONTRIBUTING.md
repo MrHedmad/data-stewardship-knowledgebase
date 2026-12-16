@@ -38,18 +38,26 @@ Here are some additional resources that you may find helpful:
 
 ### Building the DSK locally
 The DSK is rendered with [MdBook](https://rust-lang.github.io/mdBook/), which we also use to preview pages before opening a Pull Request.
-To build it you need a [Rust toolchain](https://www.rust-lang.org/tools/install), which provides `cargo`.
-Then install MdBook and the preprocessors used by the book (see [`book.toml`](book.toml)):
+To build it you need a [Rust toolchain](https://www.rust-lang.org/tools/install), which provides `cargo`, and [Python 3](https://www.python.org/downloads/), available as `python` on your `PATH`.
+Then install MdBook:
 
 ```sh
-cargo install mdbook --version 0.4.52 --locked
-cargo install mdbook-callouts --version 0.2.2 --locked
-cargo install mdbook-emojicodes --version 0.3.0 --locked
+cargo install mdbook --version 0.5.4 --locked
 ```
 
-The versions are pinned on purpose: the preprocessors and the book configuration are not yet compatible with MdBook 0.5.
-They match the ones used by the [deploy workflow](.github/workflows/deploy_book.yml), so the local build renders the same site that is published.
-If you already have a different MdBook version installed and want to keep it, add `--root ~/.local/opt/mdbook-0.4` to each command and put `~/.local/opt/mdbook-0.4/bin` first in your `PATH`.
+The version matches the one used by the [deploy workflow](.github/workflows/deploy_book.yml), so the local build renders the same site that is published.
+Callouts such as `> [!NOTE]` are built into MdBook 0.5. Emoji codes such as `:hammer:` are replaced by a small preprocessor in [`scripts/emojicodes.py`](scripts/emojicodes.py): if you add a new emoji tag to the [emoji key](src/emoji_key.md), add its code to that script too.
+If `mdbook` says the command `python scripts/emojicodes.py` wasn't found even though `python` works in your terminal, your `python` is probably a Windows app alias (the Microsoft Store or the Python install manager), which MdBook cannot start.
+You can point MdBook at the real interpreter for the current PowerShell session, without changing `book.toml`:
+
+```powershell
+$py = (python -c "import sys; print(sys.executable)").Replace('\', '/')
+$env:MDBOOK_PREPROCESSOR__EMOJICODES__COMMAND = "`"$py`" scripts/emojicodes.py"
+```
+
+On Linux or macOS, if you only have `python3`, set the same variable to `python3 scripts/emojicodes.py`.
+
+If you already have a different MdBook version installed and want to keep it, add `--root ~/.local/opt/mdbook-0.5` to the command and put `~/.local/opt/mdbook-0.5/bin` first in your `PATH`.
 
 Finally, from the root of the repository, run:
 
@@ -113,6 +121,11 @@ Keep in mind that:
   This is a :hammer: :closed_lock_with_key: [link](https://example.com) to a tool that requires a login.
   ```
   Note how the emojis are immediately before the link proper and spaced out with a single space between them and between the last emoji and the link.
+- Follow the link with a short description, on the same line, separated by a spaced em dash (` — `). In one or two sentences, say what the resource is and why a data steward would want to read or use it, and end with a full stop:
+  ```
+  - Source - :hammer: :beginner: [Title of the resource](https://example.com) — What the resource is. Why it is useful to a data steward.
+  ```
+  Write it in plain text, without links or emojis, and keep it under about 40 words.
 - Include with your link a short description on what resource this link entails, and why one would want to access and consume the resource. Try to answer the questions:
   - Is this interesting for an existing Data Steward? Does it answer some question, solve some problem or provide insight?
   - Is this useful for people who want to become Data Stewards? Is it complete, informative and easy to digest?

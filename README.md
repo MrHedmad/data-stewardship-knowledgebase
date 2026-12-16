@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dks_logo_light.png?raw=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dks_logo_dark.png?raw=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dsk_logo_dark.png?raw=true">
   <img alt="The logo for the DSK" src="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dsk_logo_dark.png?raw=true" width=600>
 </picture>
 
@@ -28,20 +28,35 @@ The idea for the DSK came from the Data Stewardship course held at the Universit
 Many resources relevant for data stewards are scattered around in the internet, and can be a bother to find.
 Here, we gather all of them in an integrated, useful object.
 
+> [!NOTE]
+> Many links in the DSK were sorted with the help of an AI assistant (Claude, by Anthropic) in December 2026.
+> It moved the links collected from the course slides into their sections, assigned their emoji tags, checked whether they still worked and wrote the short descriptions that follow them.
+> These links have not all been reviewed by a person yet, so some tags or descriptions may be inaccurate. If you spot a mistake, please open an issue or a pull request.
+
 The first draft links of the DSK were extracted from the slides that can be found in https://zenodo.org/records/11199741, originally from Dr. Elena Giglia (https://orcid.org/0000-0003-4927-2632).
 
 ## Running the book locally
 The DSK is built with [MdBook](https://rust-lang.github.io/mdBook/).
-To preview your changes on your machine, install the Rust toolchain and then the same tool versions used by the [deploy workflow](.github/workflows/deploy_book.yml):
+To preview your changes on your machine, install the Rust toolchain, [Python 3](https://www.python.org/downloads/) and the same MdBook version used by the [deploy workflow](.github/workflows/deploy_book.yml):
 
 ```sh
-cargo install mdbook --version 0.4.52 --locked
-cargo install mdbook-callouts --version 0.2.2 --locked
-cargo install mdbook-emojicodes --version 0.3.0 --locked
+cargo install mdbook --version 0.5.4 --locked
 ```
 
 > [!NOTE]
-> These versions are pinned on purpose: the book configuration and its preprocessors are not yet compatible with MdBook 0.5.
+> Emoji codes such as `:hammer:` are turned into emoji by a small Python script in [`scripts/emojicodes.py`](scripts/emojicodes.py), so `python` must be on your `PATH`.
+> Callouts such as `> [!NOTE]` are built into MdBook 0.5 and need no extra plugin.
+> If you installed `mdbook-callouts` or `mdbook-emojicodes` for an older setup, you can remove them with `cargo uninstall`.
+
+If `mdbook` says the command `python scripts/emojicodes.py` wasn't found even though `python` works in your terminal, your `python` is probably a Windows app alias (the Microsoft Store or the Python install manager), which MdBook cannot start.
+You can point MdBook at the real interpreter for the current PowerShell session, without changing `book.toml`:
+
+```powershell
+$py = (python -c "import sys; print(sys.executable)").Replace('\', '/')
+$env:MDBOOK_PREPROCESSOR__EMOJICODES__COMMAND = "`"$py`" scripts/emojicodes.py"
+```
+
+On Linux or macOS, if you only have `python3`, set the same variable to `python3 scripts/emojicodes.py`.
 
 Then, from the root of the repository, run:
 

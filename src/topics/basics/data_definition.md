@@ -58,5 +58,5 @@ An example: a scientist provides data on the migration of birds in different con
 
 ## Sources and Additional Reading Material
 
-- Sabina Leonelli, [:bookmark_tabs: "Scientific Research and Big Data", Plato Stanford Encyclopedia of Philosophy, 2020](https://plato.stanford.edu/archives/sum2020/entries/science-big-data/)
-- Sabina Leonelli, [:bookmark_tabs: "What Counts as Scientific Data? A Relational Framework", Philosophy of Science, 2016](https://doi.org/10.1086/684083)
+- Sabina Leonelli, [:bookmark_tabs: "Scientific Research and Big Data", Plato Stanford Encyclopedia of Philosophy, 2020](https://plato.stanford.edu/archives/sum2020/entries/science-big-data/) — The Stanford Encyclopedia of Philosophy entry on scientific research and big data, covering what counts as data, evidence and the ethics of data science. Useful background on the epistemology of data.
+- Sabina Leonelli, :bookmark_tabs: :lock: ["What Counts as Scientific Data? A Relational Framework", Philosophy of Science, 2016](https://doi.org/10.1086/684083) — Sabina Leonelli's article arguing that data is a relational category, defined by its portability and its potential use as evidence. Useful for thinking about what counts as data worth keeping and sharing.

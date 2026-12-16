@@ -26,15 +26,14 @@ jobs:
           fetch-depth: 0
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
-      # Versions are pinned because book.toml and the preprocessors below
-      # are not yet compatible with mdbook 0.5.x.
+      # Keep this version in sync with the README and CONTRIBUTING.md.
       - name: Install mdbook
         run: |
-          cargo install mdbook --version 0.4.52 --locked
-      - name: Install preprocessors
-        run: |
-          cargo install --locked mdbook-callouts --version 0.2.2
-          cargo install --locked mdbook-emojicodes --version 0.3.0
+          cargo install mdbook --version 0.5.4 --locked
+      # The emoji preprocessor (scripts/emojicodes.py) is run with `python`.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build Book

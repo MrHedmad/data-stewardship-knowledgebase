@@ -1,0 +1,66 @@
+name: Check links
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Every Monday at 06:00 UTC
+    - cron: "0 6 * * 1"
+  pull_request:
+    paths:
+      - "**.md"
+      - ".lycheeignore"
+      - ".github/workflows/check_links.yml"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Restore lychee cache
+        uses: actions/cache@v4
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.sha }}
+          restore-keys: lychee-
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          # Checks external links and relative links between pages.
+          # 429 (rate limited) is accepted so busy servers do not show up as broken.
+          args: >-
+            --cache --max-cache-age 3d
+            --max-retries 3 --retry-wait-time 5 --timeout 30
+            --accept "100..=103,200..=299,429"
+            --exclude-path book --exclude-path LICENSE
+            --no-progress
+            './**/*.md'
+          output: ./lychee/out.md
+          jobSummary: true
+          # Existing broken links should not block pull requests:
+          # the results are in the job summary and in the report issue.
+          fail: false
+
+      - name: Find the open link report issue
+        id: issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "${{ github.repository }}" --label link-check --state open --json number --jq '.[0].number')
+          echo "number=${number}" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update the link report issue
+        if: github.event_name != 'pull_request' && steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Link check report
+          content-filepath: ./lychee/out.md
+          issue-number: ${{ steps.issue.outputs.number }}
+          labels: link-check, automated issue

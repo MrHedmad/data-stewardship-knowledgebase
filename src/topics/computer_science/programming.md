@@ -20,11 +20,11 @@ All of these tasks (and more!) require or benefit heavily from some programming 
 
 ## How computers process information
 [:beginner: Computers](https://en.wikipedia.org/wiki/Computer) are composed of several basic components:
-- A [:beginner: motherboard](https://en.wikipedia.org/wiki/Motherboard), which connects all other components together;
-- A [:beginner: central processing unit](https://en.wikipedia.org/wiki/Central_processing_unit), or CPU, which performs basic arithmetic operations (such as sums, subtractions, and comparisons between numbers) at a very fast rate.
+- A [:beginner: motherboard](https://en.wikipedia.org/wiki/Motherboard) — Wikipedia's article on the motherboard, the main circuit board of a computer. Basic background for understanding computer hardware.
+- A [:beginner: central processing unit](https://en.wikipedia.org/wiki/Central_processing_unit) — Wikipedia's article on the central processing unit (CPU), the component that executes instructions. Basic background for understanding computer hardware.
   A CPU's speed is measured in how many computations it can do in a second, in other words, its *frequency*.
   Modern CPUs can reach frequencies of more than 3 gigahertz (3 \* 10^9), meaning 3 giga-computations per second.
-- A computer is made up of many different types of [:beginner: memory](https://en.wikipedia.org/wiki/Computer_memory).
+- A computer is made up of many different types of [:beginner: memory](https://en.wikipedia.org/wiki/Computer_memory) — Wikipedia's article on computer memory, explaining the different kinds of memory and storage. Basic background for understanding computer hardware.
   Some, like Random Access Memory (or RAM) are very fast but require constant power to retain information.
   Others, like Hard Disks or the more modern Solid State Drives (SSDs) retain information even without power and thus for longer periods of time.
 - To be useful, a computer requires a way to interface with human operators.

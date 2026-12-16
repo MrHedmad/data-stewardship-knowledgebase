@@ -12,7 +12,8 @@ This page lists courses that help research groups and projects plan their data m
 ## Planning data management in teams
 
 ### Technische Universität Berlin
-- :office: [RDM Coaching for Research Groups](https://www.tu.berlin/en/ub/szf/training-consulting/rdm-coaching-for-research-groups) — at least four sessions of 120 minutes each, including a 60-minute introductory meeting online, held in person with a research group.
+- :office: [RDM Coaching for Research Groups](https://www.tu.berlin/en/ub/szf/training-consulting/rdm-coaching-for-research-groups) — TU Berlin's research data management coaching for research groups, tailored support for a team's data practices. An example of group-level RDM support.
+    - **Format:** At least four sessions of 120 minutes each, including a 60-minute introductory meeting online, held in person with a research group.
     - **Core topics:** Any aspect of team-based data management, such as storage locations, version control, data structure, documentation, archiving, backup, data publication, responsibilities and handover processes.
     - **Learning objectives:** Example outcomes include checklists for onboarding and offboarding team members; a shared folder structure; backup rules for the group based on the 3-2-1 principle; templates for README files; strategies for data publication or archiving; and defined data management roles within the team.
     - **Exercises:** The team develops its own solution during the sessions.
@@ -21,7 +22,8 @@ This page lists courses that help research groups and projects plan their data m
 ## Collecting new data
 
 ### University of Helsinki
-- :office: [REDCap Training Sessions](https://www.helsinki.fi/en/research/services-researchers/data-support/rdm-courses-workshops) — a two-hour online training.
+- :office: [REDCap Training Sessions](https://www.helsinki.fi/en/research/services-researchers/data-support/rdm-courses-workshops) — The University of Helsinki's REDCap training sessions, on the secure web tool for building surveys and research databases. Useful for clinical and health researchers.
+    - **Format:** A two-hour online training.
     - **Core topics:** An introduction to REDCap and its features; basic functions and creating a survey; issues to pay attention to when collecting sensitive data. No previous experience is needed.
     - **Learning objectives:** Gain a baseline competency in REDCap.
     - **Resources:** Online platform and teachers.

@@ -62,8 +62,8 @@ Therefore, if you don't understand something, it is painfully obvious to someone
 To an expert eye, it is also easy to see if you actually put effort in trying to understand or you did not.
 
 I show a summary of these rules here, but you can find many resources online which go in more depth:
-- [:speech_balloon: How do I ask good questions?](https://jensrantil.github.io/posts/asking-good-questions/)
-- [:speech_balloon: :star: Python Discord - Asking good questions guide](https://www.pythondiscord.com/pages/guides/pydis-guides/asking-good-questions/)
+- [:speech_balloon: How do I ask good questions?](https://jensrantil.github.io/posts/asking-good-questions/) — Jens Rantil's blog post on how to ask good technical questions: research first, give context in one message and lead with the actual ask. Useful for anyone seeking help from colleagues or online communities.
+- [:speech_balloon: :star: Python Discord - Asking good questions guide](https://www.pythondiscord.com/pages/guides/pydis-guides/asking-good-questions/) — The Python Discord guide to asking good programming questions, with what to include (minimal code, versions, full error messages). A practical checklist before asking for help.
 
 ### Do your own problem-solving first
 When something doesn't make sense or you hit a problem, your first instinct shouldn't be to ask for help. Instead, as yourself these questions:
@@ -112,8 +112,8 @@ These notes will be your own, personal, messy knowledgebase which you can tap in
 Each minute spent on building your knowledgebase will pay off later (to a point, of course).
 
 The methods that you can leverage to build such a resource are many. Here are just a couple:
-- [:lock: Building a Second Brain - Tiago Forte](https://www.buildingasecondbrain.com/), a way to sort your notes, based on the project-centric philosophy of "getting things done".
-- [:lock: How to take smart notes - Sonke Arhens](https://www.buildingasecondbrain.com/), which explains how to create and maintain a digital [:star: zettlekasten](https://en.wikipedia.org/wiki/Zettelkasten) system.
+- [:lock: Building a Second Brain - Tiago Forte](https://www.buildingasecondbrain.com/) — The website of Tiago Forte's Building a Second Brain method for organising digital notes and knowledge. The method is sold as books and courses, with a free quickstart guide.
+- :lock: [How to take smart notes - Sonke Arhens](https://takesmartnotes.com/), which explains how to create and maintain a digital [:star: zettlekasten](https://en.wikipedia.org/wiki/Zettelkasten) — Sönke Ahrens' book on the Zettelkasten note-taking method for academic writing and thinking. A popular method for managing reading notes and ideas.
 
 Tools used to create and store these notes are pen and paper, digital documents, or specific software like the aforementioned Obsidian or Notion.
 

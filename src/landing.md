@@ -1,7 +1,7 @@
 <p style="text-align: center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dks_logo_light.png?raw=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dks_logo_dark.png?raw=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dsk_logo_dark.png?raw=true">
   <img alt="The logo for the DSK" src="https://github.com/MrHedmad/data-stewardship-knowledgebase/blob/main/src/resources/images/dsk_logo_dark.png?raw=true" width=600>
 </picture>
 
@@ -11,6 +11,11 @@
 
 > [!IMPORTANT]
 > The Data Stewardship Knowledgebase is under construction. Expect empty pages, warning signs, and hammers and nails left on the floor. It also might change drastically without notice.
+
+> [!NOTE]
+> Many links in the DSK were sorted with the help of an AI assistant (Claude, by Anthropic) in December 2026.
+> It moved the links collected from the course slides into their sections, assigned their emoji tags, checked whether they still worked and wrote the short descriptions that follow them.
+> These links have not all been reviewed by a person yet, so some tags or descriptions may be inaccurate. If you spot a mistake, please open an issue or a pull request.
 
 # Welcome
 

@@ -1,0 +1,6 @@
+# Links that lychee should not check, one regular expression per line.
+# Local preview server from the README.
+^https?://localhost
+^https?://127\.0\.0\.1
+# Placeholder used in CONTRIBUTING.md examples.
+^https?://example\.com

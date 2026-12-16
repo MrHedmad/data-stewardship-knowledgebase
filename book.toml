@@ -1,7 +1,6 @@
 [book]
 authors = ["Luca Visentin"]
 language = "en"
-multilingual = false
 src = "src"
 title = "Data Stewardship Knowledgebase"
 
@@ -12,6 +11,8 @@ site-url = "/data-stewardship-knowledgebase/"
 git-repository-url = "https://github.com/MrHedmad/data-stewardship-knowledgebase/"
 edit-url-template = "https://github.com/MrHedmad/data-stewardship-knowledgebase/edit/main/{path}"
 
-[preprocessor.callouts]
+# Callouts such as "> [!NOTE]" are built into mdBook 0.5 and need no preprocessor.
 
+# Replaces :emoji_codes: with emoji (see src/emoji_key.md and scripts/emojicodes.py).
 [preprocessor.emojicodes]
+command = "python scripts/emojicodes.py"

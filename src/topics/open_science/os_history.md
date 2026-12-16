@@ -3,25 +3,26 @@ This section covers the history of Open Science, from its inception, to crucial 
 
 ## The Open Movement in Europe
 Open Science has strong backing from the European Commission:
-- :office: :closed_book: [European research area policy agenda Years 2022/2024](https://research-and-innovation.ec.europa.eu/document/download/0c2f5f95-3274-4ab8-9acb-d6673dc238b8_en?filename=ec_rtd_era-policy-agenda-2021.pdf)
-- Neelie Kroes, ex European Commissioner for Competition and Digital Agenda - :speech_balloon: :arrow_forward: [Let's make science Open](https://www.youtube.com/watch?v=6sJbi2eaPXc)
+- :office: :closed_book: [European research area policy agenda Years 2022/2024](https://op.europa.eu/en/publication-detail/-/publication/490ee6ca-aa58-11ec-83e1-01aa75ed71a1/language-en) — The European Research Area policy agenda for 2022–2024, listing the actions EU countries agreed on, including open science and assessment reform. Useful for the EU policy framework.
+- Neelie Kroes, ex European Commissioner for Competition and Digital Agenda - :speech_balloon: :arrow_forward: [Let's make science Open](https://www.youtube.com/watch?v=6sJbi2eaPXc) — A short video of Neelie Kroes, then European Commission Vice-President, calling for science to be open. A classic policy statement from the early days of EU open science.
 
 ## Open Science and Covid-19
 The Covid-19 pandemic has highlighted the importance of Open Science. This section includes resources that discuss how Open Science has helped in the fight against Covid-19 and how it went wrong in some cases.
 
-- :cookie: :bookmark_tabs: [Open science approaches to COVID-19](https://dx.doi.org/10.12688%2Ff1000research.26084.1)
+- :cookie: :bookmark_tabs: [Open science approaches to COVID-19](https://dx.doi.org/10.12688%2Ff1000research.26084.1) — A peer-reviewed F1000Research review of open science approaches used during the COVID-19 pandemic, from data sharing to open drug discovery. Useful evidence of what openness achieved in a crisis.
     - "In response [to COVID-19], researchers have adopted open science methods to begin to combat this disease via global collaborative efforts. We summarise here some of those initiatives, and have created an updateable list to which others may be added."
-- :bookmark_tabs: OECD - [Mobilizing Science in times of crisis](https://www.oecd-ilibrary.org/sites/855c7889-en/index.html?itemId=/content/component/855c7889-en)
+- :bookmark_tabs: OECD - [Mobilizing Science in times of crisis](https://www.oecd-ilibrary.org/sites/855c7889-en/index.html?itemId=/content/component/855c7889-en) — An OECD analysis of how science was mobilised during the COVID-19 crisis and what it means for science policy. Useful for lessons on research cooperation in crises.
     - What practices were used during the pandemic, how they worked, an the work needed in the future to make science more open and collaborative.
-- :closed_book: :small_red_triangle_down: [The State of Open Data 2021 ](https://digitalscience.figshare.com/articles/report/The_State_of_Open_Data_2021/17061347)
+- :closed_book: :small_red_triangle_down: [The State of Open Data 2021 ](https://digitalscience.figshare.com/articles/report/The_State_of_Open_Data_2021/17061347) — Digital Science's State of Open Data 2021 report, the annual survey of researchers' attitudes to open data. Useful for trends in data sharing.
     - "Open Data saves lives".
     - A report on open data, including sections on the state of open data, its role in the life sciences, how open data can combat fraud, and how to engage researchers in its creation and use.
-- :newspaper: [Collaboration in the times of COVID](https://www.nature.com/articles/d41586-021-01069-w)
-- :speech_balloon: [All prints should be preprints](https://undark.org/2020/10/29/opinion-all-prints-preprints/)
+- :newspaper: [Collaboration in the times of COVID](https://www.nature.com/articles/d41586-021-01069-w) — A Nature news story on the GISAID database reaching one million SARS-CoV-2 genome sequences shared from most countries. A striking example of rapid data sharing in a pandemic.
+- :speech_balloon: [All prints should be preprints](https://undark.org/2020/10/29/opinion-all-prints-preprints/) — An Undark opinion piece arguing that the pandemic showed all research articles should first appear as preprints. A short argument for faster, open publishing.
     - An opinion piece on how the pandemic has shown the importance of preprints in scientific communication, as they immediately share knowledge with the community and the wide public. It also highlights some misconceptions about preprints.
-- :speech_balloon: :information_desk_person: :arrow_forward: Robert Terry - [Implications of the pandemic for publications](https://www.youtube.com/watch?v=TrZrRcCoQSo)
-- :newspaper: [Calling all coronavirus researchers: stay open](https://www.nature.com/articles/d41586-020-00307-x)
+- :speech_balloon: :information_desk_person: :arrow_forward: Robert Terry - [Implications of the pandemic for publications](https://www.youtube.com/watch?v=TrZrRcCoQSo) — Recordings of the Open Science FAIR 2021 plenary sessions, including on the effects of the pandemic on publishing. Useful talks from a major European open science conference.
+- :newspaper: [Calling all coronavirus researchers: stay open](https://www.nature.com/articles/d41586-020-00307-x) — A Nature editorial from February 2020 urging coronavirus researchers to share their work rapidly and openly. An example of journals backing open sharing in emergencies.
     - A controversial editorial from Springer-Nature (which is a for-profit, closed publisher) that calls for researchers to share their data and findings openly during the pandemic.
-- :speech_balloon: :cookie: [Don't lockdown research results](https://www.coalition-s.org/open-access-lessons-during-covid-19-no-lockdown-for-research-results/)
-- :newspaper: [STM makes open all coronavirus research](https://www.stm-assoc.org/2020_03_13_News_Release_Publishers_commit_to_working_together_to_combat_COVID19_.pdf) **for the duration of the outbreak**.
-- :speech_balloon: [The purpose of publications in a pandemic and beyond](https://wonkhe.com/blogs/the-purpose-of-publications-in-a-pandemic-and-beyond/)
+- :speech_balloon: :cookie: [Don't lockdown research results](https://www.coalition-s.org/open-access-lessons-during-covid-19-no-lockdown-for-research-results/) — A cOAlition S post on the open access lessons of COVID-19, arguing that research results should never be locked away. Useful for the funder perspective on open access.
+- :speech_balloon: [The purpose of publications in a pandemic and beyond](https://wonkhe.com/blogs/the-purpose-of-publications-in-a-pandemic-and-beyond/) — Elizabeth Gadd's Wonkhe blog post arguing that the pandemic exposed long-standing problems with academic publishing that need fixing. A short reflection on the purpose of publications.
+- :newspaper: :it: [Open science - cosa è andato storto durante il COVID19](https://altreconomia.it/open-science-covid-19-biorxiv/) — An Altreconomia article (in Italian) on what went wrong with open science during COVID-19, such as hasty preprints, while arguing that sharing remains the answer. A balanced Italian take on pandemic science.
+- :newspaper: [How science beat the virus](https://www.theatlantic.com/magazine/archive/2021/01/science-covid-19-manhattan-project/617262/) — An Atlantic feature on how science beat the virus, describing the unprecedented global research effort against COVID-19. A long read on what fast, collaborative science can do.
